@@ -1,0 +1,246 @@
+{
+  "main": {
+    "id": "308643110cd06690",
+    "type": "split",
+    "children": [
+      {
+        "id": "ef1529099ddc599c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e20aa9a560628d5e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "C++/标准库/容器/容器.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "容器"
+            }
+          },
+          {
+            "id": "f3df9e6d432e3c1f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "数学/微分几何/切向量.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "切向量"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "50b615fdfe0ad0ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e4f4bc0d4a68c11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7ced8bff0c43c0e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "c41bd6196bd34253",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "ed85bbef20d12e38",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 277.5
+  },
+  "right": {
+    "id": "85b4ed03b07a1e29",
+    "type": "split",
+    "children": [
+      {
+        "id": "e9432389e8fe1b62",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2fa95eb4b9143299",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "造型/Brep.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Brep 的反向链接列表"
+            }
+          },
+          {
+            "id": "b0f440ad8d234df6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "寻路算法/SNL.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "SNL 的出链列表"
+            }
+          },
+          {
+            "id": "8562b6cd9eb3edda",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "1f0914fc8e5156a3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "C++/标准库/容器/容器.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "容器 的大纲"
+            }
+          },
+          {
+            "id": "f9fb9c6d5c4a48ad",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "zk-prefixer:创建时间戳笔记": false,
+      "markdown-importer:打开 Markdown 格式转换器": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "e20aa9a560628d5e",
+  "lastOpenFiles": [
+    "数学/微分几何/切向量.md",
+    "未命名.base",
+    "未命名 1.base",
+    "未命名 3.base",
+    "未命名 4.base",
+    "未命名 2.base",
+    "NLU模块详细设计.md",
+    "mesh识别.png",
+    "DGE_UML-导出.pdf",
+    "造型/曲线/曲线造型.md",
+    "寻路算法/路径规划（Path Planning).md",
+    "数学/微分几何/连续性.md",
+    "数学/微分几何/主法向量.md",
+    "数学/微分几何/微分几何.md",
+    "数学/微分几何/曲面高斯曲率.md",
+    "数学/微分几何/曲率.md",
+    "数学/微分几何/标架.md",
+    "造型/曲线/曲线算法.md",
+    "布尔运算/CSG树.md",
+    "人工智能/神经网络.md",
+    "人工智能/人工智能.md",
+    "人工智能/强化学习.md",
+    "设计/系统架构.md",
+    "数学/线性代数/齐次矩阵.md",
+    "数学/线性代数/四元数.md",
+    "数学/线性代数/雅各比矩阵.md",
+    "数学/微积分/自然对数e.md",
+    "数学/微积分/梯度.md",
+    "数学/微积分/函数分析定义.md",
+    "数学/数值分析/容差.md",
+    "消隐/特征造型消隐.md",
+    "消隐/投影算法.md",
+    "消隐/HLR.png",
+    "寻路算法/A Comprehensive, Step-by-Step Tutorial to Computing Dubin’s Paths – Andy G's Blog.pdf",
+    "造型/TriangulationByEarClipping.pdf",
+    "造型/TetGen用户手册中文版201312312026.pdf",
+    "造型/Polygon Mesh Processing_2010.pdf",
+    "造型/BRep/BRep.png",
+    "asset/TopoShape_TShape.png",
+    "asset/Torus.png",
+    "asset/TopoDS_Shape.png",
+    "asset/surface.png",
+    "asset/snl流程.png",
+    "asset/pologonTri.png",
+    "asset/NURBS动态采样三角形数量变化.png",
+    "SNL.canvas"
+  ]
+}
